@@ -11,7 +11,7 @@ Check that the simulation result matches the theoretical value computed as:
 
 $$V_{out} = \frac{R_2}{R_1 + R_2}\times V_{in}$$
 
-You can download the LT-SPICE schematic (`.asc`) using this [link]().
+You can download the LT-SPICE schematic (`.asc`) using this [link](https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-001/example-001.asc).
 
 
 
