@@ -10,7 +10,7 @@ After performing the simulation you should observe a constant voltage as the one
 Check that the simulation result matches the theoretical value computed as:
 
 ```
-V_{out} = \frac{R_2}{R_1 + R_2}\,V_{in}
+V_{out} = \frac{R_2}{R_1 + R_2}\times V_{in}
 ```
 
 
