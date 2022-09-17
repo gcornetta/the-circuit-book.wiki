@@ -8,6 +8,8 @@ After performing the simulation you should observe a constant voltage as the one
 <img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-001/simulation-001.png" alt="Voltage divider simulation" width="50%">
 </div>
 Check that the simulation result matches the theoretical value computed as:
-```
+
+
+
 V_{out} = \frac{R_2}{R_1 + R_2}\,V_{in}
 ```
