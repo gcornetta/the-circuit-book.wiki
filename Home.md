@@ -6,10 +6,10 @@ LT-SPICE is an analog simulator based on [SPICE](https://en.wikipedia.org/wiki/S
 
 ### The Basics
 1. Example 1: The voltage divider.
-2. Example 2:
-3. Example 3: The voltage divider.
-4. Example 4:
-5. Example 5: The voltage divider.
-6. Example 6:
-7. Example 7: The voltage divider.
-8. Example 9:
+2. Example 2: Parametrised Resistors.
+3. Example 3: Potentiometer.
+4. Example 4: Ohm's Law I.
+5. Example 5: Ohm's Law II.
+6. Example 6: Ohm's Law III.
+7. Example 7: The current divider.
+8. Example 8: Equivalent Resistance.
