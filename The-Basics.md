@@ -1,5 +1,6 @@
 ## The voltage divider
 
 <div align="center">
-<img src="https://github.com/gcornetta/self-parking-car/blob/main/screenshots/mobile-interface.gif" alt="Self parking mobile interface" width="30%">
+<img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-001/example-001.png"
+"alt="Voltage divider" width="50%">
 </div>
