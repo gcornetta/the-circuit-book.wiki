@@ -46,3 +46,6 @@ The figure below shows the simulation output with $w = 50$.
 With this configuration is $R_{p_a} = R_{p_b} = 2 \textrm{K}\Omega$, thus the voltage drop on both halves is the same and equal to $2.5 \textrm{V}$. You can download the LT-SPICE schematic (`.asc`) using this [link](https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-003/example-003.asc).
 
 ## Ohm's Law I
+<div align="center">
+<img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-004/example-004.png" alt="Voltage divider" width="50%">
+</div>
