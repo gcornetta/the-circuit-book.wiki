@@ -48,14 +48,14 @@ With this configuration is $R_{p_a} = R_{p_b} = 2 \textrm{K}\Omega$, thus the vo
 ## Ohm's Law I
 This example is a very simple circuit configuration to prove Ohm's Law through a simple DC (`.op`) analysis that allows computing voltage $V$ and current $I$ across resistor $R$.
 <div align="center">
-<img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-004/example.png" alt="Voltage divider" width="50%">
+<img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-004/example.png" alt="Ohm's Law I" width="50%">
 </div>
 Voltage and currents can be determined either graphically or textually as depicted in the figure below.
 <div align="center">
 <p float="left">
-<img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-004/simulation-004-a.png" alt="Voltage divider" width="32%">
+<img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-004/simulation-004-a.png" alt="hm's Law I simulation" width="32%">
 &nbsp;&nbsp;&nbsp;
-<img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-004/simulation-004-b.png" alt="Voltage divider" width="30%">
+<img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-004/simulation-004-b.png" alt="Ohm's Law I simulation" width="30%">
 </p>
 </div>
 Simulation leads to $V=10\textrm{V}$ and $I=100\textrm{mA}$, which yields the expected value $R=\frac{10}{100 \times 10^{-3}} = 100\Omega$.
@@ -63,18 +63,27 @@ Simulation leads to $V=10\textrm{V}$ and $I=100\textrm{mA}$, which yields the ex
 You can download the LT-SPICE schematic (`.asc`) using this [link](https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-004/example-004.asc).
 
 ## Ohm's Law II
+The previous example proved the Ohm's Law for a single pair current-voltage across the resistor. To evaluate Ohm's law for several voltages, you may run a DC sweep analysis on the voltage source and plot the current measured for that boas condition.
 <div align="center">
-<img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-005/example-005.png" alt="Voltage divider" width="50%">
+<img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-005/example-005.png" alt="Ohm's Law II" width="50%">
 </div>
+The figure below show the simulation result.
+<div align="center">
+<img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-005/simulation-005.png" alt="Ohm's Law II simulation" width="50%">
+</div>
+The current-voltage characteristic is linear as expected.
+
 ## Ohm's Law III
 <div align="center">
-<img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-006/example-006.png" alt="Voltage divider" width="50%">
+<img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-006/example-006.png" alt="Ohm's Law III" width="50%">
 </div>
+
 ## The current divider
 <div align="center">
-<img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-007/example-007.png" alt="Voltage divider" width="50%">
+<img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-007/example-007.png" alt="Current divider" width="50%">
 </div>
+
 ## Equivalent resistance
 <div align="center">
-<img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-008/example-008.png" alt="Voltage divider" width="50%">
+<img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-008/example-008.png" alt="Equivalent resistance" width="50%">
 </div>
