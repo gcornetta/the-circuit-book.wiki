@@ -28,7 +28,7 @@ LT-SPICE does not have a potentiometer in its component library. To simulate the
 <img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-003/example-003.png" alt="Potentiometer" width="50%">
 </div>
 
-The position of the wiper is simulated by a parameter $w$ initially set to $50$. This means that, by default, the wiper is set at the middle (i.e., $50%$) of its full range. The parameter $R_p$ represents the potentiometer maximum value, thus the two halves resistances $R_{p_a}$ and $R_{p_b}$ are computed as follows:
+The position of the wiper is simulated by a parameter $w$ initially set to $50$. This means that, by default, the wiper is set at the middle (i.e., $50$%) of its full range. The parameter $R_p$ represents the potentiometer maximum value, thus the two halves resistances $R_{p_a}$ and $R_{p_b}$ are computed as follows:
 
 $$R_{P_a} = (1 - \frac{w}{100}) \times R_p$$
 
@@ -53,7 +53,7 @@ This example is a very simple circuit configuration to prove Ohm's Law through a
 Voltage and currents can be determined either graphically or textually as depicted in the figure below.
 <div align="center">
 <p float="left">
-<img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-004/simulation-004-a.png" alt="hm's Law I simulation" width="32%">
+<img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-004/simulation-004-a.png" alt="Ohm's Law I simulation" width="32%">
 &nbsp;&nbsp;&nbsp;
 <img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-004/simulation-004-b.png" alt="Ohm's Law I simulation" width="30%">
 </p>
@@ -74,15 +74,33 @@ The figure below show the simulation result.
 The current-voltage characteristic is linear as expected. You can download the LT-SPICE schematic (`.asc`) using this [link](https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-005/example-005.asc).
 
 ## Ohm's Law III
+Another way to prove the Ohm's law is showing that, for a given voltage, a linear relationships holds between the resistance $R$ and the inverse of the current $I$ through the resistor. This can be accomplished by performing a _parametric step analysis_ on the resistor $R$ and measuring $\frac{1}{I}$ at each iteration.
 <div align="center">
 <img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-006/example-006.png" alt="Ohm's Law III" width="50%">
 </div>
 
+As expected the relationship is linear as shown in the figure below.
+<div align="center">
+<img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-006/simulation-006.png" alt="Ohm's Law III simulation" width="50%">
+</div>
+
 You can download the LT-SPICE schematic (`.asc`) using this [link](https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-006/example-006.asc).
+
 ## The current divider
+This example demonstrates the current divider rule using a DC operating point analysis (`.op`).
 <div align="center">
 <img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-007/example-007.png" alt="Current divider" width="50%">
 </div>
+
+Currents can be determined either graphically or textually as depicted in the figure below.
+<div align="center">
+<p float="left">
+<img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-007/simulation-007-a.png" alt="Current divider simulation" width="32%">
+&nbsp;&nbsp;&nbsp;
+<img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-007/simulation-007-b.png" alt="Current divider simulation" width="30%">
+</p>
+</div>
+
 You can download the LT-SPICE schematic (`.asc`) using this [link](https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-007/example-007.asc).
 
 ## Equivalent resistance
