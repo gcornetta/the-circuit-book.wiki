@@ -43,4 +43,6 @@ The figure below shows the simulation output with $w = 50$.
 <img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-003/simulation-003.png" alt="Potentiometer simulation" width="50%">
 </div>
 
-With this configuration is $R_{p_a} = R_{p_b} = 2\,\textrm{K}\Omega$, thus the voltage drop on both halves is the same and equal to $2.5\,\textrm{V}$.
+With this configuration is $R_{p_a} = R_{p_b} = 2 \textrm{K}\Omega$, thus the voltage drop on both halves is the same and equal to $2.5 \textrm{V}$. You can download the LT-SPICE schematic (`.asc`) using this [link](https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-003/example-003.asc).
+
+## Ohm's Law I
