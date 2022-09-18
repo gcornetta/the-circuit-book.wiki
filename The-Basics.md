@@ -58,4 +58,6 @@ Voltage and currents can be determined either graphically or textually as depict
 <img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-004/simulation-004-b.png" alt="Voltage divider" width="30%">
 </p>
 </div>
-Simulation leads to $V$ and $I=100\textrm{mA}$.
+Simulation leads to $V=10\textrm{V}$ and $I=100\textrm{mA}$, which yields the expected value $R=\frac{10}{100 \times 10^{-3}} = 100\Omega$.
+
+You can download the LT-SPICE schematic (`.asc`) using this [link](https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-004/example-004.asc).
