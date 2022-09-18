@@ -53,6 +53,7 @@ With this configuration is $R_{p_a} = R_{p_b} = 2 \textrm{K}\Omega$, thus the vo
 <div align="center">
 <p float="left">
 <img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-004/simulation-004-a.png" alt="Voltage divider" width="32%">
+&nbsp;&nbsp;
 <img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-004/simulation-004-b.png" alt="Voltage divider" width="30%">
 </p>
 </div>
