@@ -47,5 +47,5 @@ With this configuration is $R_{p_a} = R_{p_b} = 2 \textrm{K}\Omega$, thus the vo
 
 ## Ohm's Law I
 <div align="center">
-<img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-004/example-004.png" alt="Voltage divider" width="50%">
+<img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-004/example.png" alt="Voltage divider" width="50%">
 </div>
