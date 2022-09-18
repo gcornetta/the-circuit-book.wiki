@@ -30,4 +30,10 @@ LT-SPICE does not have a potentiometer in its component library. To simulate the
 
 The position of the wiper is simulated by a parameter $w$ initially set to $50$. This means that, by default, the wiper is set at the middle (i.e., $50\%$) of its full range. The parameter $R_p$ represents the potentiometer maximum value, thus the two halves resistances $R_{p_a}$ and $R_{p_b}$ are computed as follows:
 
-$$ R $$
+$$R_{P_a} = (1 - \frac{w}{100}) \times R_p$$
+
+and 
+
+$$R_{P_b} = \frac{w}{100} \times R_p$$
+
+Observe that it out be $R_p = R_{p_a} + R_{p_b}$.
