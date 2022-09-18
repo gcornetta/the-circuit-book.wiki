@@ -28,4 +28,6 @@ LT-SPICE does not have a potentiometer in its component library. To simulate the
 <img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-003/example-003.png" alt="Potentiometer" width="50%">
 </div>
 
-The position of the wiper is simulated by a parameter $w$ initially set to $50$  
+The position of the wiper is simulated by a parameter $w$ initially set to $50$. This means that, by default, the wiper is set at the middle (i.e., $50\%$) of its full range. The parameter $R_p$ represents the potentiometer maximum value, thus the two halves resistances $R_{p_a}$ and $R_{p_b}$ are computed as follows:
+
+$$ R $$
