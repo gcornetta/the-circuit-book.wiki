@@ -95,7 +95,7 @@ This example demonstrates the current divider rule using a DC operating point an
 Currents can be determined either graphically or textually as depicted in the figure below.
 <div align="center">
 <p float="left">
-<img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-007/simulation-007-a.png" alt="Current divider simulation" width="32%">
+<img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-007/simulation-007-a.png" alt="Current divider simulation" width="34%">
 &nbsp;&nbsp;&nbsp;
 <img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-007/simulation-007-b.png" alt="Current divider simulation" width="30%">
 </p>
