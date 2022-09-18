@@ -119,6 +119,4 @@ The reason for inverting $I_{in}$ taking it negative can be understood from the 
 <div align="center">
 <img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-008/simulation-008-b.png" alt="Equivalent resistance simulation" width="50%">
 </div>
-Observe that LT-SPICE assumes $I_{in}$ as negative (hence going out and not in from the network). Consequently we must invert the current to obtain a positive resistance.
-
-You can download the LT-SPICE schematic (`.asc`) using this [link](https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-008/example-008.asc).
+Observe that LT-SPICE assumes $I_{in}$ as negative (hence going out and not in from the network). Consequently we must invert the current to obtain a positive resistance. You can download the LT-SPICE schematic (`.asc`) using this [link](https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-008/example-008.asc).
