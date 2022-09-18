@@ -23,8 +23,9 @@ This allows changing the component values only in the `.param` directive. The ch
 You can download the LT-SPICE schematic (`.asc`) using this [link](https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-002/example-002.asc).
 
 ## The potentiometer
-
+LT-SPICE does not have a potentiometer in its component library. To simulate the behaviour of a potentiometer two stacked parametrised resistors can be used as depicted in the Figure.
 <div align="center">
 <img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-003/example-003.png" alt="Potentiometer" width="50%">
 </div>
 
+The position of the wiper is simulated by a parameter $w$ initially set to $50$  
