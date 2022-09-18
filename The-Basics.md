@@ -46,14 +46,16 @@ The figure below shows the simulation output with $w = 50$.
 With this configuration is $R_{p_a} = R_{p_b} = 2 \textrm{K}\Omega$, thus the voltage drop on both halves is the same and equal to $2.5 \textrm{V}$. You can download the LT-SPICE schematic (`.asc`) using this [link](https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-003/example-003.asc).
 
 ## Ohm's Law I
+This example is a very simple circuit configuration to prove Ohm's Law through a simple DC (`.op`) analysis that allows computing voltage $V$ and current $I$ across resistor $R$.
 <div align="center">
 <img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-004/example.png" alt="Voltage divider" width="50%">
 </div>
-
+Voltage and currents can be determined either graphically or textually as depicted in the figure below.
 <div align="center">
 <p float="left">
 <img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-004/simulation-004-a.png" alt="Voltage divider" width="32%">
-&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;
 <img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-004/simulation-004-b.png" alt="Voltage divider" width="30%">
 </p>
 </div>
+Simulation leads to $V$ and $I=100\textrm{mA}$.
