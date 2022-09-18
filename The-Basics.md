@@ -71,19 +71,23 @@ The figure below show the simulation result.
 <div align="center">
 <img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-005/simulation-005.png" alt="Ohm's Law II simulation" width="50%">
 </div>
-The current-voltage characteristic is linear as expected.
+The current-voltage characteristic is linear as expected. You can download the LT-SPICE schematic (`.asc`) using this [link](https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-005/example-005.asc).
 
 ## Ohm's Law III
 <div align="center">
 <img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-006/example-006.png" alt="Ohm's Law III" width="50%">
 </div>
 
+You can download the LT-SPICE schematic (`.asc`) using this [link](https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-006/example-006.asc).
 ## The current divider
 <div align="center">
 <img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-007/example-007.png" alt="Current divider" width="50%">
 </div>
+You can download the LT-SPICE schematic (`.asc`) using this [link](https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-007/example-007.asc).
 
 ## Equivalent resistance
 <div align="center">
 <img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-008/example-008.png" alt="Equivalent resistance" width="50%">
 </div>
+
+You can download the LT-SPICE schematic (`.asc`) using this [link](https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-008/example-008.asc).
