@@ -61,3 +61,20 @@ Voltage and currents can be determined either graphically or textually as depict
 Simulation leads to $V=10\textrm{V}$ and $I=100\textrm{mA}$, which yields the expected value $R=\frac{10}{100 \times 10^{-3}} = 100\Omega$.
 
 You can download the LT-SPICE schematic (`.asc`) using this [link](https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-004/example-004.asc).
+
+## Ohm's Law II
+<div align="center">
+<img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-005/example-005.png" alt="Voltage divider" width="50%">
+</div>
+## Ohm's Law III
+<div align="center">
+<img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-006/example-006.png" alt="Voltage divider" width="50%">
+</div>
+## The current divider
+<div align="center">
+<img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-007/example-007.png" alt="Voltage divider" width="50%">
+</div>
+## Equivalent resistance
+<div align="center">
+<img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-008/example-008.png" alt="Voltage divider" width="50%">
+</div>
