@@ -95,17 +95,30 @@ This example demonstrates the current divider rule using a DC operating point an
 Currents can be determined either graphically or textually as depicted in the figure below.
 <div align="center">
 <p float="left">
-<img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-007/simulation-007-a.png" alt="Current divider simulation" width="34%">
+<img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-007/simulation-007-a.png" alt="Current divider simulation" width="33%">
 &nbsp;&nbsp;&nbsp;
 <img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-007/simulation-007-b.png" alt="Current divider simulation" width="30%">
 </p>
 </div>
+As expected $I_{in}=I_{R_1} + I_{R_2}$.
 
 You can download the LT-SPICE schematic (`.asc`) using this [link](https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-007/example-007.asc).
 
 ## Equivalent resistance
+The equivalent resistance is the combination of the resistances (series- or parallel-connected) of a network. The equivalent resistance can be computed by applying the Ohm's Law at the input of the network as:
+$$R_{eq} = \frac{V_{in}}{I_{in}}$$
+Where $V_{in}$ is the input voltage at the network terminals, and $I_{in}$ is the input current in the network. 
 <div align="center">
 <img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-008/example-008.png" alt="Equivalent resistance" width="50%">
 </div>
+The computation can be accomplished by running a DC analysis (`.op`) and then plotting $\frac{V_{in}}{-I_{in}}$ which yields, as expected, to $R_{eq}=25\textrm{K}\Omega$ as shown in the figure below.
+<div align="center">
+<img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-008/simulation-008-a.png" alt="Equivalent resistance simulation" width="50%">
+</div>
+The reason for inverting $I_{in}$ taking it negative can be understood from the figure below.
+<div align="center">
+<img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-008/simulation-008-b.png" alt="Equivalent resistance simulation" width="50%">
+</div>
+Observe that LT-SPICE assumes $I_{in}$ as negative (hence going out and not in from the network). Consequently we must invert the current to obtain a positive resistance.
 
 You can download the LT-SPICE schematic (`.asc`) using this [link](https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-008/example-008.asc).
