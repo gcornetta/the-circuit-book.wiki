@@ -71,7 +71,9 @@ The figure below show the simulation result.
 <div align="center">
 <img src="https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-005/simulation-005.png" alt="Ohm's Law II simulation" width="50%">
 </div>
-The current-voltage characteristic is linear as expected. You can download the LT-SPICE schematic (`.asc`) using this [link](https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-005/example-005.asc).
+The current-voltage characteristic is linear as expected. 
+
+You can download the LT-SPICE schematic (`.asc`) using this [link](https://github.com/gcornetta/the-circuit-book/blob/main/simulations/basic/example-005/example-005.asc).
 
 ## Ohm's Law III
 Another way to prove the Ohm's law is showing that, for a given voltage, a linear relationships holds between the resistance $R$ and the inverse of the current $I$ through the resistor. This can be accomplished by performing a _parametric step analysis_ on the resistor $R$ and measuring $\frac{1}{I}$ at each iteration.
