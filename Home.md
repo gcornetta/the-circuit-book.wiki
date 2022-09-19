@@ -16,10 +16,15 @@ In the website there are also links to video tutorials and other learning resour
 <img src="https://github.com/gcornetta/the-circuit-book/blob/main/figs/LT-SPICE-2.png" alt="LT-SPICE WEB" width="50%">
 </div>
 
-## MAC tutorial
-In this simple tutorial, you will learn the details of using LTspice on a MAC and how to set up and analyse a circuit. The Mac and Windows versions of LT-SPICE are quite similar, but there are some differences that can be confusing. This tutorial is intended to gain a better understanding of the simulator and get rid of this initial confusion.
+## Mac tutorial
+In this simple tutorial, you will learn the details of using LTspice on a Mac and how to set up and analyse a circuit. The Mac and Windows versions of LT-SPICE are quite similar, but there are some differences that can be confusing. This tutorial is intended to gain a better understanding of the simulator and get rid of this initial confusion.
 
 In this tutorial you will perform a DC analysis on a simple resistive circuit. The focus here is on the the simulation setup, not on the details of the specific circuit. Once you have become expert in setting up circuits in LT-SPICE, you will be able to analyse more complex circuits and to perform more advanced simulations. 
+
+There are basically three differences between Mac and Windows version:
+1. The first difference we note is that the Mac version presents a very spartan user interface. Nearly all interaction occurs through contextual pop-up menus. The pop-up menus are activated by clicking the right mouse button.
+2. The second difference we note is that on Windows, the simulation details are set up using a standard dialog box. Conversely, on macOS, the simulation is specified using explicitly spice directive statements which are embedded in the schematic. This is not difficult, but it requires a previous knowledge of the spice directive statements.
+3. The third difference is that the Mac version has some weaknesses in presenting the simulation results. In particular, DC results are a bit awkward on the Mac. Also, the tools for manipulating graphs are not quite as complete as on the Windows version. However, there are workarounds to the few shortcomings. Certainly, the differences are not serious enough to keep you from using your preferred computing platform.
 
 ## Windows tutorial
 
