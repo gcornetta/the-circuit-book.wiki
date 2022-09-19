@@ -4,7 +4,7 @@ LT-SPICE is an analog simulator based on [SPICE](https://en.wikipedia.org/wiki/S
 
 ## LT-SPICE Installation
 Installation of LT-SPICE is straightforward. LT-SPICE is a freeware software available for MAC and Windows that can be downloaded from 
-
+[Analog Devices website](https://www.analog.com/en/design-center/design-tools-and-calculators/ltspice-simulator.html).
 ## Contents
 
 ### The Basics
