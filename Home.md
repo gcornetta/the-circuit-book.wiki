@@ -27,7 +27,10 @@ There are basically three differences between Mac and Windows version:
 3. The third difference is that the Mac version has some weaknesses in presenting the simulation results. In particular, DC results are a bit awkward on the Mac. Also, the tools for manipulating graphs are not quite as complete as on the Windows version. However, there are workarounds to the few shortcomings. Certainly, the differences are not serious enough to keep you from using your preferred computing platform.
 
 ### Drawing Circuit Schematic
-
+First draw the circuit schematic as depicted below.
+<div align="center">
+<img src="https://github.com/gcornetta/the-circuit-book/blob/main/figs/mac-tutorial-01.gif" alt="Mac-tutorial" width="50%">
+</div>
 ## Windows tutorial
 
 ## Contents
