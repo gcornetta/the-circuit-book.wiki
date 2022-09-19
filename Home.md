@@ -33,6 +33,11 @@ First draw the circuit schematic as depicted below.
 </div>
 
 Launch LT-SPICE. A __Welcome to LTspice__ dialog appears with some options for opening files. Choose __Start a new, blank schematic__. An empty schematic-drawing window opens. You should probably give the file a name and save it. If we use the __File→Save__ menu option, the file will be saved with a generic name like __Draft1.asc__ in a folder named __LTspice__ that has been created the documents folder of your user directory. If you use the __File→Save As__ option, you can choose the name and location for the file. In the future, you can open existing files using __File→Open__ or by double-clicking the file icon in the finder.
+
+To place a component right-click somewhere within the schematic window. From the pop-up menu, choose __Draft→Component__. The __Select Component Symbol__ dialog opens. You could scroll through the items list to find the component, but it is easier to use the search box and type the name of the component you are looking for. There are also keyboard shortcut for the components; for example, you can type `r` to place a resistor, `c` to place a capacitor, `l` to place an inductor and `g` to place a ground.
+
+
+
 ## Windows tutorial
 
 ## Contents
