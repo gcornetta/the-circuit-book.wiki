@@ -26,6 +26,8 @@ There are basically three differences between Mac and Windows version:
 2. The second difference we note is that on Windows, the simulation details are set up using a standard dialog box. Conversely, on macOS, the simulation is specified using explicitly spice directive statements which are embedded in the schematic. This is not difficult, but it requires a previous knowledge of the spice directive statements.
 3. The third difference is that the Mac version has some weaknesses in presenting the simulation results. In particular, DC results are a bit awkward on the Mac. Also, the tools for manipulating graphs are not quite as complete as on the Windows version. However, there are workarounds to the few shortcomings. Certainly, the differences are not serious enough to keep you from using your preferred computing platform.
 
+### Drawing Circuit Schematic
+
 ## Windows tutorial
 
 ## Contents
