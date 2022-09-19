@@ -16,6 +16,10 @@ In the website there are also links to video tutorials and other learning resour
 <img src="https://github.com/gcornetta/the-circuit-book/blob/main/figs/LT-SPICE-2.png" alt="LT-SPICE WEB" width="50%">
 </div>
 
+## MAC tutorial
+In this simple tutorial, you will learn the details of using LTspice on a MAC and how to set up and analyse a circuit. The Mac and Windows versions of LT-SPICE are quite similar, but there are some differences that can be confusing. This tutorial is intended to gain a better understanding of the simulator and get rid of this initial confusion.
+## Windows tutorial
+
 ## Contents
 
 ### The Basics
