@@ -18,6 +18,9 @@ In the website there are also links to video tutorials and other learning resour
 
 ## MAC tutorial
 In this simple tutorial, you will learn the details of using LTspice on a MAC and how to set up and analyse a circuit. The Mac and Windows versions of LT-SPICE are quite similar, but there are some differences that can be confusing. This tutorial is intended to gain a better understanding of the simulator and get rid of this initial confusion.
+
+In this tutorial you will perform a DC analysis on a simple resistive circuit. The focus here is on the the simulation setup, not on the details of the specific circuit. Once you have become expert in setting up circuits in LT-SPICE, you will be able to analyse more complex circuits and to perform more advanced simulations. 
+
 ## Windows tutorial
 
 ## Contents
