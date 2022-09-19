@@ -10,6 +10,12 @@ Installation of LT-SPICE is straightforward. LT-SPICE is a freeware software ava
 <img src="https://github.com/gcornetta/the-circuit-book/blob/main/figs/LT-SPICE-1.png" alt="LT-SPICE WEB" width="50%">
 </div>
 
+In the website there are also links to video tutorials and other learning resources.
+
+<div align="center">
+<img src="https://github.com/gcornetta/the-circuit-book/blob/main/figs/LT-SPICE-2.png" alt="LT-SPICE WEB" width="50%">
+</div>
+
 ## Contents
 
 ### The Basics
