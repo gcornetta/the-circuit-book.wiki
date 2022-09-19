@@ -31,6 +31,8 @@ First draw the circuit schematic as depicted below.
 <div align="center">
 <img src="https://github.com/gcornetta/the-circuit-book/blob/main/figs/mac-tutorial-01.gif" alt="Mac-tutorial" width="80%">
 </div>
+
+Launch LT-SPICE. A __Welcome to LTspice__ dialog appears with some options for opening files. Choose __Start a new, blank schematic__. An empty schematic-drawing window opens. You should probably give the file a name and save it. If we use the __File→Save__ menu option, the file will be saved with a generic name like __Draft1.asc__ in a folder named __LTspice__ that has been created the documents folder of your user directory. If you use the __File→Save As__ option, you can choose the name and location for the file. In the future, you can open existing files using __File→Open__ or by double-clicking the file icon in the finder.
 ## Windows tutorial
 
 ## Contents
