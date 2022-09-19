@@ -36,7 +36,12 @@ Launch LT-SPICE. A __Welcome to LTspice__ dialog appears with some options for o
 
 To place a component right-click somewhere within the schematic window. From the pop-up menu, choose __Draft→Component__. The __Select Component Symbol__ dialog opens. You could scroll through the items list to find the component, but it is easier to use the search box and type the name of the component you are looking for. There are also keyboard shortcut for the components; for example, you can type `r` to place a resistor, `c` to place a capacitor, `l` to place an inductor and `g` to place a ground.
 
+To place another component you have first to hit `ESC` key and then select another component as described previously in this tutorial. While a component is still attached to the cursor, there are a couple of actions that we could use to change the orientation.
+ 1. __Option-R__ (or __command-R__) rotates the component clockwise by 90°.
+ 2. __Option-E__ (or __command-E__) flips the component left-right (i.e. around a vertical axis).
+ 3. __Control-Z__ undoes a previous command.
 
+All these actions can be also performed later during circuit editing.
 
 ## Windows tutorial
 
