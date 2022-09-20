@@ -69,10 +69,10 @@ The next step consists in configuring LT-SPICE for simulation. This entails choo
 <img src="https://github.com/gcornetta/the-circuit-book/blob/main/figs/mac-tutorial-03.gif" alt="Mac-tutorial" width="80%">
 </div>
 
-The Window version of LTspice and other simulators like P-SPICE use dialog boxes to enter information about analysis type. The relevant command to run a DC operation point analysis is `.OP`. To invoke it, right-click out away from the circuit to open the pop-up menu, then choose __Draft→SPICE Directive_. In the dialog box that opens, type `.OP`.
+The Window version of LTspice and other simulators like P-SPICE use dialog boxes to enter information about analysis type. The relevant command to run a DC operation point analysis is `.OP`. To invoke it, right-click out away from the circuit to open the pop-up menu, then choose __Draft→SPICE Directive_. In the dialog box that opens, type `.OP` (recall that SPICE is case-insensitive, so it does not really matter whether you use uppercase letters or not).
 
 ### Running the simulation and displaying the results
-
+Finally, you are ready to simulate and see the results. There are several ways to see DC voltages and currents, and each will be described in the sequel. To begin the simulation, right-click in an open area of the drawing window and choose the __Run__ menu item from the pop-up. Or click the __Run icon__ (i.e., the running man) at the top of the window.
 
 ## Windows tutorial
 
