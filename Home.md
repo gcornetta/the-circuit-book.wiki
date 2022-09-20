@@ -28,6 +28,7 @@ There are basically three differences between Mac and Windows version:
 
 ### Drawing Circuit Schematic
 First draw the circuit schematic as depicted below.
+
 <div align="center">
 <img src="https://github.com/gcornetta/the-circuit-book/blob/main/figs/mac-tutorial-01.gif" alt="Mac-tutorial" width="80%">
 </div>
