@@ -54,6 +54,11 @@ To place a ground you can either use the keyboard shortcut `g`or right-click and
 Note that there is only one __node 0__ in a circuit, but you can use multiple ground symbols in the schematic. Every ground symbol will be treated as being connected to __node 0__. For example, in the case of the tutorial circuit, you could have connected individually to ground the voltage source, the current source and resistor $R_1$. Using multiple ground symbols is a good option to simplify wiring in complex schematics.
 
 ### Edit nets, component values, and names
+Next, you need to enter specific values for the components. If desired, you can also change the reference names and label the nets (nodes) of the circuit as shown below.
+
+<div align="center">
+<img src="https://github.com/gcornetta/the-circuit-book/blob/main/figs/mac-tutorial-02.gif" alt="Mac-tutorial" width="80%">
+</div>
 
 ### Configuring the analysis
 
