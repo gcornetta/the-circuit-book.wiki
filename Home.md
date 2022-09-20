@@ -60,7 +60,7 @@ Next, you need to enter specific values for the components. If desired, you can 
 <img src="https://github.com/gcornetta/the-circuit-book/blob/main/figs/mac-tutorial-02.gif" alt="Mac-tutorial" width="80%">
 </div>
 
-To change component values, hover the mouse over the component (note that the cursor changes to a _finger_ icon) and then right-click to bring up a dialog where the value can be changed. Enter the desired value and click OK. Observe that SPICE treats units as optional. SPICE knows that a voltage source value needs to be in volts, a resistor value needs to be in ohms, etc. Unit prefixes can be used. For example, a $1000~\Omega$ resistor could be listed in SPICE as `1k` (note that SPICE is case insensitive so you could use indistinctly both uppercase and lowercase letters). 
+To change component values, hover the mouse over the component (note that the cursor changes to a _pointing finger_ icon) and then right-click to bring up a dialog where the value can be changed. Enter the desired value and click OK. Observe that SPICE treats units as optional. SPICE knows that a voltage source value needs to be in volts, a resistor value needs to be in ohms, etc. Unit prefixes can be used. For example, a $1000~\Omega$ resistor could be listed in SPICE as `1k` (note that SPICE is case insensitive so you could use indistinctly both uppercase and lowercase letters). 
 
 ### Configuring the analysis
 
