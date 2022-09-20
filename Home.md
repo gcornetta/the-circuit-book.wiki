@@ -63,6 +63,13 @@ Next, you need to enter specific values for the components. If desired, you can 
 To change component values, hover the mouse over the component (note that the cursor changes to a _pointing finger_ icon) and then right-click to bring up a dialog where the value can be changed. Enter the desired value and click OK. Observe that SPICE treats units as optional. SPICE knows that a voltage source value needs to be in volts, a resistor value needs to be in ohms, etc. Unit prefixes can be used. For example, a $1000~\Omega$ resistor could be listed in SPICE as `1k` (note that SPICE is case insensitive so you could use indistinctly both uppercase and lowercase letters). 
 
 ### Configuring the analysis
+The next step consists in configuring LT-SPICE for simulation. This entails choosing the king of analysis to perform. In this tutorial you will run a DC operating point analysis. This is where LT-SPICE for Mac substantially differs from the Windows version. On Mac, the simulator uses text commands from the original text-file-input version of SPICE and embeds them into the schematic as depicted below. 
+
+<div align="center">
+<img src="https://github.com/gcornetta/the-circuit-book/blob/main/figs/mac-tutorial-03.gif" alt="Mac-tutorial" width="80%">
+</div>
+
+The Window version of LTspice and other simulators like P-SPICE use dialog boxes to enter information about analysis type. The relevant command to run a DC operation point analysis is `.OP`. To invoke it, right-click out away from the circuit to open the pop-up menu, then choose __Draft→SPICE Directive_. In the dialog box that opens, type `.OP`.
 
 ### Running the simulation and displaying the results
 
