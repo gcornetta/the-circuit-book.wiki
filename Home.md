@@ -72,7 +72,23 @@ The next step consists in configuring LT-SPICE for simulation. This entails choo
 The Window version of LTspice and other simulators like P-SPICE use dialog boxes to enter information about analysis type. The relevant command to run a DC operation point analysis is `.OP`. To invoke it, right-click out away from the circuit to open the pop-up menu, then choose __Draft→SPICE Directive_. In the dialog box that opens, type `.OP` (recall that SPICE is case-insensitive, so it does not really matter whether you use uppercase letters or not).
 
 ### Running the simulation and displaying the results
-Finally, you are ready to simulate and see the results. There are several ways to see DC voltages and currents, and each will be described in the sequel. To begin the simulation, right-click in an open area of the drawing window and choose the __Run__ menu item from the pop-up. Or click the __Run icon__ (i.e., the running man) at the top of the window.
+Finally, you are ready to simulate and see the results. There are several ways to see DC voltages and currents, and each will be described in the sequel. To begin the simulation, right-click in an open area of the drawing window and choose the __Run__ menu item from the pop-up. Or click the __Run icon__ (i.e., the running man) at the top of the window. Assuming that there were no run-time errors in the simulation, a blank window will open like shown below. The window is for plotting the simulation results. Since making a plot for DC values is very unusual, just close that window for now.
+
+<div align="center">
+<img src="https://github.com/gcornetta/the-circuit-book/blob/main/figs/mac-tutorial-04.gif" alt="Mac-tutorial" width="80%">
+</div>
+
+In LT-SPICE, the simplest way to see all of the DC results is to examine the log file that is created during the simulation. Right-click the mouse and from the pop-menu choose __View→SPICE Error Log__. The window that opens has the DC node voltages and component currents.
+By default, nodes are labelled as __nxxx__ being _xxx_ a number (e.g. 001, 002, 003, etc.). Recall that the reference node (i.e., ground) is labelled as __0__. Node labels are automatically assigned by LT-SPICE when building the schematics and the user cannot automatically know which node is which. This is the reason why assigning a known label to a node as done before is a good practice.
+Alternatively, when using default node numbering, you can go back to the schematic window and hover the mouse over a node. In the toolbar at the top of the window, there will be a message specifying the node number.
+
+The simulation log reports the voltages at each node and the currents through all the components. Even this is not the case for this tutorial, in some cases you may observe negative currents in the simulation log. This peculiarity is due to the way in which SPICE defines current direction. To understand it is better showing the textual __netlist__ created by the simulator. A netlist is a text files that represents the circuit components and how they are connected. To view it, right-click and from the pop-up menu choose __View→SPICE Netlist__. A window opens, showing the text file that defines the circuit for SPICE as depicted below
+
+<div align="center">
+<img src="https://github.com/gcornetta/the-circuit-book/blob/main/figs/mac-tutorial-05.gif" alt="Mac-tutorial" width="80%">
+</div>
+
+SPICE always defines current as positive flowing from the first node to the second. For example, resistor R1 is defined between N003 and N001. 
 
 ## Windows tutorial
 
