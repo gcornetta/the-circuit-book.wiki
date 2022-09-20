@@ -46,6 +46,19 @@ All these actions can be also performed later during circuit editing.
 
 You can wire the components together using the wire tool. To do that right-click and choose __Draft→Wires__ from the pop-up menu. The cursor turns into a giant pair of cross-hairs that extend horizontally and vertically across the entire window. These are helpful in aligning the placement of the wires. Note that the wire tools allows you drawing multiple wires, to stop drawing you must press `ESC` key.
 
+Finally, don't forget to add a __global ground__ to your circuit. Every SPICE circuit is required to have a ground connection (which SPICE labels as node 0) since all the nodal voltages of a circuit are computed with respect to this ground. A common SPICE user error is forgetting to include a ground. The result will be an error message when the simulation is started. 
+
+To place a ground you can either use the keyboard shortcut `g`or right-click and choose __Draft→Net Name__ from the pop-up menu. In this case, when the __Enter Net Name dialog__ appears you must select the option __GND (global node 0)__ and then click OK.
+
+Note that there is only one __node 0__ in a circuit, but you can use multiple ground symbols in the schematic. Every ground symbol will be treated as being connected to __node 0__. For example, in the case of the tutorial circuit, you could have connected individually to ground the voltage source, the current source and resistor $R_1$. Using multiple ground symbols is a good option to simplify wiring in complex schematics.
+
+### Edit nets, component values, and names
+
+### Configuring the analysis
+
+### Running the simulation and displaying the results
+
+
 ## Windows tutorial
 
 ## Contents
