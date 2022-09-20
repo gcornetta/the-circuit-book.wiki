@@ -88,7 +88,7 @@ The simulation log reports the voltages at each node and the currents through al
 <img src="https://github.com/gcornetta/the-circuit-book/blob/main/figs/mac-tutorial-5.png" alt="Mac-tutorial" width="80%">
 </div>
 
-SPICE always defines current as positive flowing from the first node to the second. For example, resistor R1 is defined between N003 and N001. 
+Each line corresponds to one component, with a name, the node connections, and the value. SPICE always defines current as positive flowing from the first node to the second. For example, resistor $R_2$ is defined between $b$ and $a$. So for $R_2$, the current is considered positive flowing from $b$ and $a$. Thus negative currents, when they are present, are actually flowing in the opposite direction.
 
 ## Windows tutorial
 
