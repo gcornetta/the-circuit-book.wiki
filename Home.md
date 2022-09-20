@@ -85,7 +85,7 @@ Alternatively, when using default node numbering, you can go back to the schemat
 The simulation log reports the voltages at each node and the currents through all the components. Even this is not the case for this tutorial, in some cases you may observe negative currents in the simulation log. This peculiarity is due to the way in which SPICE defines current direction. To understand it is better showing the textual __netlist__ created by the simulator. A netlist is a text files that represents the circuit components and how they are connected. To view it, right-click and from the pop-up menu choose __View→SPICE Netlist__. A window opens, showing the text file that defines the circuit for SPICE as depicted below
 
 <div align="center">
-<img src="https://github.com/gcornetta/the-circuit-book/blob/main/figs/mac-tutorial-05.gif" alt="Mac-tutorial" width="80%">
+<img src="https://github.com/gcornetta/the-circuit-book/blob/main/figs/mac-tutorial-05.png" alt="Mac-tutorial" width="80%">
 </div>
 
 SPICE always defines current as positive flowing from the first node to the second. For example, resistor R1 is defined between N003 and N001. 
